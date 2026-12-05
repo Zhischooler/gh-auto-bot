@@ -1,5 +1,7 @@
 # gh-auto-bot
 
+[![Automatically reply to issues](https://github.com/Zhischooler/gh-auto-bot/actions/workflows/issue-auto-reply.yml/badge.svg)](https://github.com/Zhischooler/gh-auto-bot/actions/workflows/issue-auto-reply.yml)
+
 面向 GitHub 项目的自动化工具集。自动回复 Issue 是当前的一个起点，后续会逐步扩展到更多仓库协作、维护和工作流自动化场景。
 
 ## 项目目标
